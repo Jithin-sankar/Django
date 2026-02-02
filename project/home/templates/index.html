@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Home{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/home.css' %}">
+{% endblock %}
+
+{% block content %}
+<div class="word">
+<h1 class="home-title">Welcome to City Hospital</h1>
+    <p class="home-subtitle">Advanced care, trusted doctors</p>
+</div>
+<div class="home-container">
+
+    
+    
+    <input type="radio" name="slider" id="s1" checked>
+    <input type="radio" name="slider" id="s2">
+    <input type="radio" name="slider" id="s3">
+
+    <div class="slider">
+
+        <div class="slides">
+            <div class="slide">
+                <img src="{% static 'image/hos1.jpg' %}">
+            </div>
+            <div class="slide">
+                <img src="{% static 'image/hos2.jpg' %}">
+            </div>
+            <div class="slide">
+                <img src="{% static 'image/hos3.jpg' %}">
+            </div>
+        </div>
+
+      
+        <div class="arrows">
+            <label for="s3" class="prev">&#10094;</label>
+            <label for="s1" class="prev">&#10094;</label>
+            <label for="s2" class="prev">&#10094;</label>
+
+            <label for="s2" class="next">&#10095;</label>
+            <label for="s3" class="next">&#10095;</label>
+            <label for="s1" class="next">&#10095;</label>
+        </div>
+
+      
+        <div class="dots">
+            <label for="s1"></label>
+            <label for="s2"></label>
+            <label for="s3"></label>
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}
